@@ -61,7 +61,7 @@ const SVG_PUNNETT = `<svg viewBox="0 0 180 120" width="180" height="120" style="
 const BANKS = {
   experiment: [
     { prompt: "A student tests how fertilizer amount affects tomato height. What is the INDEPENDENT variable?", answer: "Amount of fertilizer added", wrong: ["Height of the tomato plant", "Type of pot used", "Amount of sunlight"], hint: "Independent = what the scientist intentionally changes!" },
-    { prompt: "In the same tomato experiment, what is the DEPENDENT variable?", answer: "Height of the tomato plant", wrong: ["Amount of fertilizer", "Brand of ruler", "Color of watering can"], hint: "Dependent = the outcome you MEASURE!" },
+    { prompt: "A student tests how fertilizer amount affects tomato plant height. What is the DEPENDENT variable?", answer: "Height of the tomato plant", wrong: ["Amount of fertilizer", "Brand of ruler", "Color of watering can"], hint: "Dependent = the outcome you MEASURE!" },
     { prompt: "Why does every fair experiment need a CONTROL group (e.g., plants with NO fertilizer)?", answer: "As a baseline to compare whether the fertilizer actually made a difference", wrong: ["To save money on supplies", "To make the chart prettier", "Because plants hate fertilizer"], hint: "Without a baseline, you can't prove what caused the change!" }
   ],
   graphs: [
@@ -96,9 +96,26 @@ const BANKS = {
   ]
 };
 
+const _bags = new Map();
+const _lastPrompt = new Map();
+function drawFromBank(levelId, bank) {
+  let bag = _bags.get(levelId);
+  if (!bag || bag.length === 0) {
+    bag = shuffle([...bank]);
+    const prev = _lastPrompt.get(levelId);
+    if (bag.length > 1 && bag[bag.length - 1].prompt === prev) {
+      [bag[0], bag[bag.length - 1]] = [bag[bag.length - 1], bag[0]];
+    }
+    _bags.set(levelId, bag);
+  }
+  const item = bag.pop();
+  _lastPrompt.set(levelId, item.prompt);
+  return item;
+}
+
 export function generateHypothesisQuestion(levelId) {
   const bank = BANKS[levelId] || BANKS.experiment;
-  const item = bank[Math.floor(Math.random() * bank.length)];
+  const item = drawFromBank(levelId, bank);
   return {
     prompt: item.prompt,
     svg: item.svg || "",
