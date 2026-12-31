@@ -233,6 +233,232 @@ export const LEVELS = [
   }
 ];
 
+export const LEVEL_LESSONS = {
+  experiment: [
+    {
+      icon: "🧪",
+      title: "Independent vs. Dependent Variables",
+      bullets: [
+        "Independent Variable: the ONE factor the scientist intentionally changes (e.g., amount of fertilizer).",
+        "Dependent Variable: the outcome you MEASURE as a result (e.g., height of the tomato plant).",
+        "Controlled Variables (Constants): everything else kept identical so it's a fair test!"
+      ],
+      spoken: "Independent versus dependent variables! The independent variable is the one thing you intentionally change. The dependent variable is the outcome you measure, and controlled variables stay constant for a fair test."
+    },
+    {
+      icon: "⚖️",
+      title: "Control Groups & Fair Tests",
+      bullets: [
+        "Every fair experiment needs a CONTROL group (like plants with NO fertilizer) as a baseline for comparison.",
+        "Never change two variables at once — otherwise you can't tell which one caused the result!",
+        "A good hypothesis is a testable If-Then prediction (e.g., If water is warmer, then sugar dissolves faster)."
+      ],
+      spoken: "Control groups and fair tests! A control group gives you a baseline to compare against. Change only one variable at a time, and write a testable if-then hypothesis."
+    },
+    {
+      icon: "📏",
+      title: "Observations, Data & Lab Tools",
+      bullets: [
+        "Observations use direct senses or measurements; Inferences interpret or explain what happened.",
+        "Record quantitative (numerical) data like 14.2 cm instead of vague words like 'pretty tall'.",
+        "Use a graduated cylinder for accurate liquid volume — and if data disproves your hypothesis, report it honestly and revise!"
+      ],
+      spoken: "Observations, data, and lab tools! Observations are direct facts; inferences are interpretations. Use exact numbers, measure liquid volume with a graduated cylinder, and always report real data honestly."
+    }
+  ],
+  graphs: [
+    {
+      icon: "📈",
+      title: "Reading Axes (Remember DRY MIX!)",
+      bullets: [
+        "X-axis (horizontal): holds the Manipulated / Independent variable (MIX).",
+        "Y-axis (vertical): holds the Dependent / Responding variable (DRY).",
+        "Line graphs are best for showing continuous change over time!"
+      ],
+      spoken: "Reading science graphs! Remember DRY MIX: Dependent goes on the Y-axis, and Independent goes on the X-axis. Line graphs are ideal for showing change over time."
+    },
+    {
+      icon: "↗️↘️",
+      title: "Direct, Inverse & Flat Lines",
+      bullets: [
+        "Direct (positive) relationship: both variables rise together (e.g., hotter water dissolves more sugar).",
+        "Inverse (negative) relationship: one goes UP while the other goes DOWN (e.g., Pressure × Volume = constant).",
+        "A completely FLAT horizontal line on a distance-time graph means the object is STOPPED (speed = 0)."
+      ],
+      spoken: "Direct, inverse, and flat lines! In a direct relationship, both values rise together. In an inverse relationship, one rises while the other falls. A flat distance line means the object is stopped."
+    },
+    {
+      icon: "🎯",
+      title: "Mean, Outliers & Interpolation",
+      bullets: [
+        "Mean (average) = sum of all trials divided by the number of trials.",
+        "An Outlier is a single extreme value far from the rest — always check it for measurement error!",
+        "Interpolation means estimating a value BETWEEN two measured points on a table or graph."
+      ],
+      spoken: "Mean, outliers, and interpolation! Find the mean by adding trials and dividing by the count. Watch out for extreme outliers, and use interpolation to estimate values between measured data points."
+    }
+  ],
+  genetics: [
+    {
+      icon: "🧬",
+      title: "Punnett Squares & DNA Pairing",
+      bullets: [
+        "In a Bb × Bb Punnett square, the 4 boxes are BB, Bb, Bb, and bb — so recessive (bb) is 25% (1/4)!",
+        "Just one dominant allele (T) masks a recessive allele (t), so Tt shows the dominant Tall trait.",
+        "DNA Base Pairing: Adenine (A) pairs with Thymine (T), and Cytosine (C) pairs with Guanine (G)!"
+      ],
+      spoken: "Punnett squares and DNA pairing! In a B-b by B-b cross, 25 percent of offspring are recessive b-b. One dominant allele masks a recessive one. In DNA, A always pairs with T, and C always pairs with G."
+    },
+    {
+      icon: "🔬",
+      title: "Cell Organelles",
+      bullets: [
+        "Nucleus: the cell's control center that stores DNA.",
+        "Mitochondria: the 'powerhouse' that converts glucose into usable energy (ATP).",
+        "Chloroplasts: found in PLANT cells (not animal cells) to perform photosynthesis!"
+      ],
+      spoken: "Cell organelles! The nucleus stores DNA, mitochondria are the powerhouse converting glucose into ATP energy, and plant cells have chloroplasts for photosynthesis."
+    },
+    {
+      icon: "🌱",
+      title: "Mitosis, Osmosis & Evolution",
+      bullets: [
+        "Mitosis divides one cell into two genetically IDENTICAL body cells for growth and repair.",
+        "Osmosis is the movement of WATER across a semi-permeable membrane from high to low concentration.",
+        "Mutations are random changes in DNA; Natural Selection favors traits that help organisms survive and reproduce!"
+      ],
+      spoken: "Mitosis, osmosis, and natural selection! Mitosis makes identical body cells. Osmosis moves water across cell membranes. Helpful inherited variations become more common through natural selection."
+    }
+  ],
+  chemistry: [
+    {
+      icon: "⚛️",
+      title: "Inside the Atom",
+      bullets: [
+        "Protons carry a POSITIVE (+) charge in the nucleus — an element's Atomic Number equals its proton count!",
+        "Neutrons sit in the nucleus with ZERO (neutral) charge.",
+        "Electrons carry a NEGATIVE (−) charge orbiting outside; sharing electrons forms a Covalent Bond!"
+      ],
+      spoken: "Inside the atom! Protons are positive and set the atomic number. Neutrons are neutral, and negative electrons orbit outside. When atoms share electrons, they form a covalent bond."
+    },
+    {
+      icon: "🍋🧼",
+      title: "The pH Scale (0 to 14)",
+      bullets: [
+        "pH less than 7 = Acid (like lemon juice at pH 2).",
+        "pH equal to 7 = Neutral (pure water).",
+        "pH greater than 7 = Base / Alkaline (like baking soda solution at pH 9)."
+      ],
+      spoken: "The pH scale runs from zero to fourteen! Below seven is an acid like lemon juice, seven is neutral pure water, and above seven is a base like baking soda."
+    },
+    {
+      icon: "⚖️🔥",
+      title: "Conservation of Mass, Density & Heat",
+      bullets: [
+        "Law of Conservation of Mass: total mass stays identical before and after a closed chemical reaction (2 H₂ + O₂ → 2 H₂O).",
+        "Density = Mass ÷ Volume (e.g., 24 g ÷ 6 cm³ = 4 g/cm³).",
+        "Exothermic reactions release heat to their surroundings (making hand warmers feel warm)!"
+      ],
+      spoken: "Conservation of mass, density, and heat! Atoms are rearranged, never destroyed, so total mass stays constant. Density equals mass divided by volume, and exothermic reactions release heat."
+    }
+  ],
+  physics: [
+    {
+      icon: "🚀",
+      title: "Newton's Three Laws of Motion",
+      bullets: [
+        "1st Law (Inertia): objects stay at rest or keep moving unless acted on by a force.",
+        "2nd Law (F = m × a): Force equals Mass × Acceleration (5 kg × 4 m/s² = 20 N).",
+        "3rd Law: every action force has an equal and opposite reaction force!"
+      ],
+      spoken: "Newton's three laws of motion! First law is inertia. Second law is Force equals mass times acceleration. Third law says every action has an equal and opposite reaction."
+    },
+    {
+      icon: "🎢",
+      title: "Energy, Speed, Work & Friction",
+      bullets: [
+        "Potential Energy is stored height energy (highest at the top of a hill); Kinetic Energy is motion energy.",
+        "Average Speed = Distance ÷ Time (36 km ÷ 2 hr = 18 km/h); Work = Force × Distance (in Joules).",
+        "Friction opposes sliding motion between touching surfaces and converts motion into heat."
+      ],
+      spoken: "Energy, speed, work, and friction! Height gives potential energy, speed equals distance divided by time, work equals force times distance in joules, and friction opposes sliding."
+    },
+    {
+      icon: "⚡☀️",
+      title: "Waves, Circuits & Heat Transfer",
+      bullets: [
+        "Wave Frequency (measured in Hertz) is the number of complete waves passing a point each second.",
+        "In a SERIES circuit (one single loop), removing one bulb breaks the path and turns ALL bulbs off!",
+        "Radiation is the only heat transfer method that travels through the empty vacuum of space."
+      ],
+      spoken: "Waves, circuits, and heat transfer! Frequency in hertz counts waves per second. In a series circuit, removing one bulb breaks the whole loop. Only radiation carries the Sun's heat through space."
+    }
+  ],
+  earth: [
+    {
+      icon: "🌋🪨",
+      title: "Tectonic Plates & Rocks",
+      bullets: [
+        "Earth's crust is divided into slowly moving tectonic plates that cause earthquakes and volcanoes at their edges.",
+        "Igneous rock cools from melted magma/lava; Sedimentary rock forms in layers and preserves most fossils!"
+      ],
+      spoken: "Tectonic plates and rocks! Moving tectonic plates cause earthquakes and volcanoes. Igneous rock cools from lava, while layered sedimentary rock preserves fossils."
+    },
+    {
+      icon: "🌍🌊",
+      title: "Seasons, Tides & Atmosphere",
+      bullets: [
+        "Earth's 23.5° axial tilt as it orbits the Sun causes our four seasons.",
+        "Ocean tides are mainly caused by the gravitational pull of the Moon.",
+        "The Stratosphere contains the ozone layer that shields Earth from harmful UV rays!"
+      ],
+      spoken: "Seasons, tides, and the atmosphere! Earth's 23.5 degree tilt creates seasons, the Moon's gravity drives ocean tides, and the stratosphere holds the protective ozone layer."
+    },
+    {
+      icon: "🌿☀️",
+      title: "Ecosystems & Renewable Energy",
+      bullets: [
+        "In an energy pyramid, Producers (plants) at the base hold the MOST total energy (~10% passes up each level).",
+        "Plants absorb Carbon Dioxide (CO₂) during photosynthesis; fungi & bacteria are Decomposers that recycle nutrients.",
+        "Solar and wind are renewable energy sources; coal, oil, and natural gas are nonrenewable fossil fuels."
+      ],
+      spoken: "Ecosystems and renewable energy! Producers hold the most energy in an energy pyramid, plants absorb carbon dioxide, decomposers recycle dead matter, and solar and wind are renewable."
+    }
+  ],
+  viewpoints: [
+    {
+      icon: "🔍",
+      title: "ACT Conflicting Viewpoints Strategy",
+      bullets: [
+        "First find what BOTH scientists agree on (common ground), then spot the key claim where they disagree.",
+        "To test between two competing hypotheses, pick an experiment where they predict DIFFERENT outcomes!",
+        "Look for concrete physical evidence (like an asteroid iridium layer) that directly supports one model."
+      ],
+      spoken: "Conflicting viewpoints strategy! Identify where both scientists agree, pinpoint where they disagree, and look for evidence or tests that separate the two hypotheses."
+    },
+    {
+      icon: "🧪",
+      title: "Reliable Experiments & Avoiding Bias",
+      bullets: [
+        "Repeat trials and average results to reduce random measurement error.",
+        "Double-blind studies hide who receives real medicine vs. placebo to eliminate expectation bias.",
+        "Correlation does NOT prove causation — watch for a hidden third variable causing both trends!"
+      ],
+      spoken: "Reliable experiments and avoiding bias! Repeat trials to reduce random error, use double-blind designs to prevent bias, and remember that correlation does not prove causation."
+    },
+    {
+      icon: "📚",
+      title: "Peer Review, Sampling & Theories",
+      bullets: [
+        "Peer Review means independent experts inspect a study's methods and math before publication.",
+        "Fair surveys need a large, RANDOM, representative sample — not a tiny biased group.",
+        "A scientific Theory (like Germ Theory) is a broad explanation backed by vast, repeatedly tested evidence!"
+      ],
+      spoken: "Peer review, sampling, and theories! Independent experts verify studies through peer review, fair polls require random samples, and scientific theories are backed by massive tested evidence."
+    }
+  ]
+};
+
 export function getLevel(id) {
   return LEVELS.find((l) => l.id === id) || LEVELS[0];
 }
