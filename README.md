@@ -1,5 +1,7 @@
 # Hypothesis Heroes 🔬📊
 
+![Gameplay Demo](./assets/demo.gif)
+
 An 8-bit retro Science Reasoning RPG aligned to **NGSS, GED Science, and ACT Science Reasoning** (Ages 11–18)!
 
 **[▶ Play Now on GitHub Pages](https://jacobbeasley.github.io/hypothesis-heroes/)**
