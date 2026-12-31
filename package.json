@@ -1,0 +1,12 @@
+{
+  "name": "hypothesis-heroes",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "8-bit RPG Science Reasoning, Data Graphs, Genetics, Chemistry & Physics adventure aligned to NGSS, GED Science & ACT Science.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs"
+  },
+  "license": "Apache-2.0"
+}
