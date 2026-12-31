@@ -6,5 +6,5 @@ export const GAME_CONFIG = {
   cachePrefix: "hph-pwa-",
   manifestId: "/hypothesis-heroes/",
   defaultFriendlyPace: false,
-  defaultVoiceEnabled: false
+  defaultVoiceEnabled: true
 };
